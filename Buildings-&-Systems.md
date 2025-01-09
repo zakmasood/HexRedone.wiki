@@ -20,7 +20,7 @@ In **H3X**, buildings are the backbone of your factory. Each building has a uniq
 
 ## 🔗 **Connection System**
 
-Buildings in **H3X** interact through a flexible connection system. Connections are managed via a singular dynamic connection manager, which allows modular links between buildings.
+Buildings in **H3X** interact through a flexible connection system. Connections are managed via a singular dynamic connection manager, which allows modular links between buildings. For more info, take a look at the [connections and logic page.](https://github.com/zakmasood/HexRedone/wiki/Connections)
 
 ---
 

@@ -53,7 +53,7 @@ Check out the GAMEBASICSLINK page for detailed gameplay instructions!
 
 ## 💡 **Feedback and Support**
 
-Have questions or feedback? Join our community discussions on the [Issues](https://github.com/zakmasood/HexRedone/issues)] page or contribute directly through [Pull Requests](https://github.com/zakmasood/H3XRewrite/pulls).
+Have questions or feedback? Join our community discussions on the [Issues](https://github.com/zakmasood/HexRedone/issues) page or contribute directly through [Pull Requests](https://github.com/zakmasood/H3XRewrite/pulls).
 
 ---
 

@@ -27,7 +27,7 @@ Navigate through the documentation to explore everything H3X has to offer:
 
 ### **Buildings & Systems**
 - BUILDING TYPES LINK (WIKI)
-- STORAGE AND CONNECTIONS LINK (WIKI)
+- [Connecting, Connectors and Connections.](https://github.com/zakmasood/HexRedone/wiki/Connections)
 - RESOURCE PROCESSING LINK (WIKI)
 
 ### **Development Insights**

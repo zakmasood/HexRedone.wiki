@@ -53,7 +53,7 @@ Check out the GAMEBASICSLINK page for detailed gameplay instructions!
 
 ## 💡 **Feedback and Support**
 
-Have questions or feedback? Join our community discussions on the [[Issues](https://github.com/zakmasood/HexRedone/issues)](https://github.com/zakmasood/H3XRewrite/issues) page or contribute directly through [[Pull Requests](https://github.com/zakmasood/H3XRewrite/pulls)](https://github.com/zakmasood/H3XRewrite/pulls).
+Have questions or feedback? Join our community discussions on the [Issues](https://github.com/zakmasood/HexRedone/issues)] page or contribute directly through [Pull Requests](https://github.com/zakmasood/H3XRewrite/pulls).
 
 ---
 
@@ -64,8 +64,8 @@ Ready to dive into the world of H3X? Start building, optimizing, and automating 
 ---
 
 ### 🔗 **Quick Links**
-- [[GitHub Repository](https://github.com/zakmasood/H3XRedone)](https://github.com/zakmasood/H3XRedone)
-- [[Official MVS Discord](https://discord.gg/UQnXZS3bwH)]
+- [GitHub Repository](https://github.com/zakmasood/H3XRedone)
+- [Official MVS Discord](https://discord.gg/UQnXZS3bwH)
 
 ### 🫡 **Credits**
 - [RedBlobGames, Hexagon Grids.](https://www.redblobgames.com/grids/hexagons/)

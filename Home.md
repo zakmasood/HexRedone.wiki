@@ -55,13 +55,6 @@ Check out the GAMEBASICSLINK page for detailed gameplay instructions!
 
 Have questions or feedback? Join our community discussions on the [Issues](https://github.com/zakmasood/HexRedone/issues) page or contribute directly through [Pull Requests](https://github.com/zakmasood/H3XRewrite/pulls).
 
----
-
-## 🚀 **Let's Build Together**
-
-Ready to dive into the world of H3X? Start building, optimizing, and automating your way to factory greatness!
-
----
 
 ### 🔗 **Quick Links**
 - [GitHub Repository](https://github.com/zakmasood/H3XRedone)

@@ -9,14 +9,10 @@ In **H3X**, buildings are the backbone of your factory. Each building has a uniq
 ### 1. **Resource Extractors**
 - Extracts raw resources like stone or wood from tiles containing resources.
 
-
-
 ### 2. **Storage Buildings**
 - Holds raw materials for buildings like the Sawmill or Furnace, also acts like a buffer.
 
-
 ### 3. **Utility Buildings**
-
 - **Connectable Buildings**: Framework-based structures with multiple connection points for resource transfer.
   - Examples: Most connectable building types, Eg: Furnace, Sawmill, etc.
 
@@ -50,8 +46,8 @@ This system can be configured dynamically via .JSON files.
 
 ### **Tips for Optimization**
 - Place storages centrally to reduce transportation time.
-
 - More tips soon!
+
 ---
 
 ## 🔧 **Planned Features**
